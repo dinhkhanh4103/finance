@@ -1,0 +1,16 @@
+export default {
+  loading: require('./File/loading.json'),
+  successfully: require('./File/successfully.json'),
+  emptyNotification: require('./File/emptyNotification.json'),
+  faceId: require('./File/faceId.json'),
+  touchId: require('./File/touchId.json'),
+  biometrics: require('./File/biometrics.json'),
+  sayHello: require('./File/message-hola-screen'),
+  emptyData: require('./File/emptyData.json'),
+  error: require('./File/error.json'),
+  rate: require('./File/rate.json'),
+  GPS: require('./File/GPS.json'),
+  supporter: require('./File/supporter.json'),
+  animationDanger: require('./File/animationDanger.json'),
+  updating: require('./File/updating.json'),
+}

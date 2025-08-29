@@ -1,0 +1,14 @@
+import * as React from 'react'
+import Svg, {SvgProps, Path} from 'react-native-svg'
+import {getSvgSize} from '@smileTech/helpers/sizeHelper'
+const IconDocumentIds = (props: SvgProps) => (
+  <Svg {...props} viewBox="0 0 24 24" fill="none" {...getSvgSize(24, 24, props.width)}>
+    <Path
+      d="M22 12C22 8.229 22 6.343 20.828 5.172C19.657 4 17.771 4 14 4H10C6.229 4 4.343 4 3.172 5.172C2 6.343 2 8.229 2 12C2 15.771 2 17.657 3.172 18.828C4.343 20 6.229 20 10 20H14C17.771 20 19.657 20 20.828 18.828C21.482 18.175 21.771 17.3 21.898 16M10 16H6M14 16H12.5M2 10H7M22 10H11"
+      stroke="black"
+      strokeWidth={1.5}
+      strokeLinecap="round"
+    />
+  </Svg>
+)
+export default IconDocumentIds

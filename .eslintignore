@@ -1,0 +1,23 @@
+# Bỏ qua các thư mục máy tạo
+ios/
+android/
+dist/
+coverage/
+
+# Bỏ qua các tệp không cần kiểm tra
+node_modules/
+public/
+smileTech/
+
+#Bỏ qua rác
+app/component/itemAnimation/ItemAnimationSmall.tsx
+.eslintrc.js
+ReactotronConfig.js
+App.test.tsx
+Colors.ts
+babel.config.js
+commitlint.config.js
+index.js
+jest.config.js
+metro.config.js
+react-native.config.js

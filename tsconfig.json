@@ -1,0 +1,46 @@
+// {
+//   "extends": "@tsconfig/react-native/tsconfig.json"
+// }
+
+// prettier-ignore
+{
+  "extends": "@tsconfig/react-native/tsconfig.json", /* Recommended React Native TSConfig base */
+  "compilerOptions": {
+    "jsx": "react",
+    /* Visit https://aka.ms/tsconfig.json to read more about this file */
+    /* Completeness */
+    "skipLibCheck": true /* Skip type checking all .d.ts files. */,
+    "baseUrl": ".",
+    "allowJs": true,
+    "noEmit": true,
+    "strict": true,
+    "paths": {
+      "app/*": [
+        "app/*"
+      ],
+      "assets/*": [
+        "assets/*"
+      ],
+      // "@tuanOs/*": [
+      //   "tuanOs/*"
+      // ],
+      "@smileTech/*": [
+        "smileTech/*"
+      ],
+      // "@tuanOs":["./tuanOs"]
+    }
+    
+  }
+
+
+
+  // "compilerOptions": {
+  //   "allowJs": true,
+  //   "noEmit": true,
+  //   "baseUrl": ".",
+  //   "paths": {
+  //     "@tuanOs":["./tuanOs"]
+  //   }
+  // }
+  
+}

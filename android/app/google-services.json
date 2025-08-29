@@ -1,0 +1,291 @@
+{
+  "project_info": {
+    "project_number": "879940033634",
+    "project_id": "smt-technology-group",
+    "storage_bucket": "smt-technology-group.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879940033634:android:c463a03dec3375e77a053b",
+        "android_client_info": {
+          "package_name": "com.ftcv2.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879940033634-f9q98k8tck75po38i0gk2qriqhlbs8kb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ftcv2.app",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "879940033634-l3ocg6798hrci0llpo0bhb7857jb8rao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ftcv2.app",
+            "certificate_hash": "641b320157712fd65aea066caf95ecf37eb153b8"
+          }
+        },
+        {
+          "client_id": "879940033634-int036dhjck6l5sifqgs961ge46k8qap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmaZ99ZfKEG_ZWQIUKmNnUDV2s-2slhEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879940033634-aceoup09j0srci0njq55nq7l5p9quk3o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "879940033634-p70soa0sn661cntatd46ah8tfha0ljom.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ftcfinance.app.vn",
+                "app_store_id": "6705131990"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879940033634:android:9d40fcac048bb97b7a053b",
+        "android_client_info": {
+          "package_name": "com.tomvisinh.smiletechvn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879940033634-6pbpi8n3n8lkhg657v77i169i14s31en.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomvisinh.smiletechvn",
+            "certificate_hash": "1c3929aef223cab094872bc0fd25fb6b6008d2e7"
+          }
+        },
+        {
+          "client_id": "879940033634-gspv08d8ia2phr0r8dh0ttk39sqm5nef.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomvisinh.smiletechvn",
+            "certificate_hash": "a47e30cffaab540a24ce1ccd8434fa6bc0fc3571"
+          }
+        },
+        {
+          "client_id": "879940033634-lhubacco8sibkqfsnmmr97u8bb3jvf3j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomvisinh.smiletechvn",
+            "certificate_hash": "4a7962bb3fbb5d6a2cfb0c54c9c1e2c8bc2b6826"
+          }
+        },
+        {
+          "client_id": "879940033634-pdlth7uco2r7k72tc16dl4s10lp5ak9n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomvisinh.smiletechvn",
+            "certificate_hash": "641b320157712fd65aea066caf95ecf37eb153b8"
+          }
+        },
+        {
+          "client_id": "879940033634-int036dhjck6l5sifqgs961ge46k8qap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmaZ99ZfKEG_ZWQIUKmNnUDV2s-2slhEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879940033634-aceoup09j0srci0njq55nq7l5p9quk3o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "879940033634-p70soa0sn661cntatd46ah8tfha0ljom.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ftcfinance.app.vn",
+                "app_store_id": "6705131990"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879940033634:android:4e1182a466cf1a977a053b",
+        "android_client_info": {
+          "package_name": "smiletech.com.timeszones"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879940033634-1ipk7fka956jpenbkh5f66hhp4m9e8da.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "smiletech.com.timeszones",
+            "certificate_hash": "5cde8b6264d6ff520b7737436ff8e0628596bca9"
+          }
+        },
+        {
+          "client_id": "879940033634-vuqr7km83ff3pjg78lpldstusffpfddi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "smiletech.com.timeszones",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "879940033634-int036dhjck6l5sifqgs961ge46k8qap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmaZ99ZfKEG_ZWQIUKmNnUDV2s-2slhEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879940033634-aceoup09j0srci0njq55nq7l5p9quk3o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "879940033634-p70soa0sn661cntatd46ah8tfha0ljom.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ftcfinance.app.vn",
+                "app_store_id": "6705131990"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879940033634:android:c6c55a4393aa2fce7a053b",
+        "android_client_info": {
+          "package_name": "smiletech.owticket.vn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879940033634-bbtea4gp9ch8r462p0orqq7p3gm8r7v6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "smiletech.owticket.vn",
+            "certificate_hash": "73c884e9ebd6aa4b850f4f2700bf1b0ec1da01b4"
+          }
+        },
+        {
+          "client_id": "879940033634-rhvuq7sqbtt26i21r8ehs2m856dncben.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "smiletech.owticket.vn",
+            "certificate_hash": "641b320157712fd65aea066caf95ecf37eb153b8"
+          }
+        },
+        {
+          "client_id": "879940033634-int036dhjck6l5sifqgs961ge46k8qap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmaZ99ZfKEG_ZWQIUKmNnUDV2s-2slhEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879940033634-aceoup09j0srci0njq55nq7l5p9quk3o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "879940033634-p70soa0sn661cntatd46ah8tfha0ljom.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ftcfinance.app.vn",
+                "app_store_id": "6705131990"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879940033634:android:9c50a85bde6431607a053b",
+        "android_client_info": {
+          "package_name": "timeszones.smiletech.vn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879940033634-a5guk4lvk3v086ol389c0c10uvrds8us.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "timeszones.smiletech.vn",
+            "certificate_hash": "de92a2da67391f8cffeacb207226907a9b4dfa82"
+          }
+        },
+        {
+          "client_id": "879940033634-o4phhh8a6ji3g7c968v3h40k0a8og07v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "timeszones.smiletech.vn",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "879940033634-int036dhjck6l5sifqgs961ge46k8qap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmaZ99ZfKEG_ZWQIUKmNnUDV2s-2slhEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879940033634-aceoup09j0srci0njq55nq7l5p9quk3o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "879940033634-p70soa0sn661cntatd46ah8tfha0ljom.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ftcfinance.app.vn",
+                "app_store_id": "6705131990"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

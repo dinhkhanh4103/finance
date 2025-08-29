@@ -1,0 +1,61 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/BeVietnamPro-Black.ttf",
+      "sha1": "9bd040df948da2adca70b7adbed9d0c34090515f"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-BlackItalic.ttf",
+      "sha1": "d2229e6bed385fce335491f5ec0f0f699e099f40"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Bold.ttf",
+      "sha1": "a4472c72a8d77bddad647d4697f39c5dce3704a1"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-BoldItalic.ttf",
+      "sha1": "4ebda1f3e55124eab5956ea2fd3b6ea3e637cb11"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Italic.ttf",
+      "sha1": "47f496f725a8d46bbb1c89ea01bba58c88194b48"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Light.ttf",
+      "sha1": "630db61daad1eddbd13f06bf518da4ce7554e44e"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-LightItalic.ttf",
+      "sha1": "ce86deda87e3bccd534ed3aa452645febdb82b65"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Medium.ttf",
+      "sha1": "335861f8781e6b7cab79a9a1f22860534a959d5e"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-MediumItalic.ttf",
+      "sha1": "94982056c29a5b14e09358ffc1ea3f6b0d8d3138"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Regular.ttf",
+      "sha1": "63c11707fcbc5ed24d9bc0566a8abe869707496e"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-SemiBold.ttf",
+      "sha1": "92ca55ad8df02babc054e9bf9901644b2e9152ca"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-SemiBoldItalic.ttf",
+      "sha1": "c6d400d30de37a9a072d275568d0c383761484c8"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-Thin.ttf",
+      "sha1": "b3e3395c3407e3f8abac9e4165f446afc47dd286"
+    },
+    {
+      "path": "assets/fonts/BeVietnamPro-ThinItalic.ttf",
+      "sha1": "25e8b33c2b81cdd9b50d5c8d453cf14b827c8b69"
+    }
+  ]
+}
